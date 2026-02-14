@@ -1,0 +1,13 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF4D6D" />
+      <stop offset="100%" stop-color="#FF8FA3" />
+    </linearGradient>
+    <filter id="ADB5BD">
+        <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#4A0E1C" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <path d="M256 448l-30-27.2C119.6 325 48 260.6 48 181.2 48 116.8 98.4 66.4 162.8 66.4c36.4 0 71.6 17.2 93.2 44.4 21.6-27.2 56.8-44.4 93.2-44.4 64.4 0 114.8 50.4 114.8 114.8 0 79.4-71.6 143.8-178 239.6L256 448z" fill="url(#g)" filter="url(#ADB5BD)"/>
+  <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-family="serif" font-weight="bold" font-size="250" fill="white">L</text>
+</svg>
